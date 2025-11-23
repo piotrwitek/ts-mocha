@@ -68,6 +68,9 @@ By default `ts-mocha` use the `--transpile-only` option of ts-node to make tests
 ```bash
 ts-mocha --type-check -p src/ src/**/*.spec.ts
 ```
+#### Parallel testing
+
+The use of `ts-mocha` for `-p` to indicate `--project` conflicts with the `mocha` use of `-p` as a shorthand for `--parallel`. With `ts-mocha`, you must use `--parallel` to activate parallel testing mode.
 
 ### Watch Mode
 
