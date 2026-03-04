@@ -69,6 +69,8 @@ By default `ts-mocha` use the `--transpile-only` option of ts-node to make tests
 ts-mocha --type-check -p src/ src/**/*.spec.ts
 ```
 
+`--posix-exit-codes` - exit with standard POSIX exit codes: 0 for success, 1 for failure (instead of the number of failed tests). Also exits with a non-zero POSIX code if interrupted with a fatal signal.
+
 ### Watch Mode
 
 If you want your tests to be automatically rerun when your code changes, add both the `-w` flag and the `--watch-files` flag telling it to watch for specified TypeScript files.
